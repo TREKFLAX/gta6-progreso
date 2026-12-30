@@ -2,7 +2,7 @@
 
 Tu partida de GTA VI y **todas tus estadísticas** en Discord, en un panel propio y en OBS. En español.
 
-### [⬇ Descargar la última versión](https://github.com/TREKFLAX/gta6-progreso/releases/latest)
+### [⬇ Descargar TREKFLAX GTA6 1.1.0](https://github.com/TREKFLAX/gta6-progreso/raw/main/descarga/TREKFLAX-GTA6.zip)
 
 ![El panel, con el cielo de Leonida al atardecer, la matrícula con el progreso y la tarjeta de Discord](capturas/panel.png)
 
