@@ -1,6 +1,6 @@
 # TREKFLAX GTA6
 
-Tu partida de GTA VI y **todas tus estadísticas** en Discord, en un panel propio y en OBS. En español.
+Tu partida de GTA VI y **todas tus estadísticas** en Discord, en un panel propio y en OBS. En español. [English below](#english).
 
 ### [⬇ Descargar TREKFLAX GTA6 1.1.0](https://github.com/TREKFLAX/gta6-progreso/raw/main/descarga/TREKFLAX-GTA6.zip)
 
@@ -69,6 +69,16 @@ Para quitarlo, abre `Quitar.cmd` y borra la carpeta.
 | No ves tus botones | Es normal: Discord no te enseña los tuyos, los ven los demás. |
 
 El archivo `datos/registro.txt` cuenta lo que ha pasado. Pégalo si abres un [aviso](https://github.com/TREKFLAX/gta6-progreso/issues).
+
+## English
+
+**TREKFLAX GTA6** shows your GTA VI story progress and stats on Discord, in a local dashboard and in an OBS bar. **The interface is in Spanish only for now.**
+
+1. You need [ViceHook](https://github.com/0x000NULL/vicehook/releases/latest) 0.33 or later (it includes ViceLuau).
+2. [Download the zip](https://github.com/TREKFLAX/gta6-progreso/raw/main/descarga/TREKFLAX-GTA6.zip) and extract it into the game folder, next to `mods`.
+3. Run `Instalar.cmd` (install), then restart the game. `Panel.cmd` opens the dashboard and `Quitar.cmd` uninstalls.
+
+It only reads your save, never writes to it, and has no cheats. Tested on one Windows 11 PC with Vodka Continued 1.1.4 and game build 1.0.2.1.
 
 ## Créditos y licencia
 
