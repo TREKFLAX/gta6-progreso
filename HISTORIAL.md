@@ -1,0 +1,97 @@
+# Historial de GTA 6
+
+De la primera partida guardada en este PC a la última, la del 30 de diciembre de 2026 a las 2:43.
+
+## Resumen por fechas
+
+| Partida | Total | Historia | Misiones | Tareas | Bandas | Dinero ganado |
+|---|---|---|---|---|---|---|
+| 13 dic, 15:27 | 1,58 % | 2,97 % | 2 | 0 | 0 | 20 $ |
+| 19 dic, 18:23 | 6,53 % | 10,89 % | 10 | 2 | 2 | 3.636 $ |
+| 29 dic, 2:52 | 34,98 % | 46,53 % | — | — | 16 | — |
+| 29 dic, 21:13 | 39,04 % | 49,50 % | 48 | 73 | 17 | 462.376 $ |
+| 30 dic, 2:32 | 41,99 % | 52,47 % | 51 | 84 | 20 | 754.033 $ |
+| 30 dic, 2:43 | 42,28 % | 52,47 % | 51 | 84 | 21 | 779.671 $ |
+
+De la partida del 29 a las 2:52 no queda copia, solo los datos apuntados ese día.
+
+## Día a día
+
+### 13 de diciembre
+
+- Empiezas la historia: Prologue y Gone Fishing.
+
+### Hasta el 19 de diciembre
+
+- 8 misiones más, hasta Feng Shui.
+- Primeras bandas: Exotic Animals Front y Fishing Shacks.
+- Primer descubrimiento submarino y primeros doblones del Nuestra Señora del Ocio.
+- Primera arma única: Kingfishers W-22.
+
+### 23 y 24 de diciembre
+
+- 30 tesoros de Kenton en una sola noche, los de 5 naufragios, y el último doblón del Ocio.
+- 5 descubrimientos submarinos.
+
+### Entre el 20 y el 27 de diciembre
+
+- Bandas: Brooks Boatworks, Backroom Weed Front y June Warehouse.
+
+### 28 de diciembre y madrugada del 29
+
+- Bandas, por orden: Kingpin Bowling, Stash House, Gas Station Meth Front, Sunrise RV Park, Irons Building Supply, Hog Stars Garage, Biker Hideout, JanJak's Garage, Leonida Carrier Warehouse, Slator Towing Inc y La Cascara Motel.
+- Los 2 primeros cromos y 2 relojes Crowex.
+- Acabas en 34,98 %.
+
+### Entre el 19 y el 29 de diciembre, sin día exacto
+
+- Terminas los capítulos 1 y 2 y empiezas el 3.
+- 11 joyerías y casas de empeño y 17 atracos a tiendas.
+- Joyas vendidas: objetivo de 100.000 $ completado.
+- 11 armas únicas más, 3 carreras ganadas y 6 oros en el campo de tiro.
+- Garajes: Mitchel Auto Center, Persistence Road y Port Gellhorn Station.
+
+## Hoy: de la tarde del 29 a las 2:43 del 30
+
+**Del 34,98 % al 42,28 %** en total y del 46,53 % al 52,47 % en la historia.
+
+### Bandas: 5
+
+- Kamar Devon Community Center (17:50), con un arma única y un reloj Novak
+- Illegal Goods Store, con la Eris Fresh DSG, la moto Tropical Manchez y la caja fuerte
+- Casa Guardia (1:58), con la Guardia Brothers FRA, el Nightlight Schafter, un reloj Crowex y la caja fuerte
+- Saber Shipping Yard, con la Guardian ES18, el Cherry Bomb Chino y la caja fuerte
+- Saber Shipping Facility (2:40), con la Guardia Brothers VF5, un reloj Blanc & Giroux y la caja fuerte
+
+### Historia
+
+- Unas 6 misiones más. Las 3 últimas: Top Billing, First Impressions y Crosstown Traffic.
+
+### Tesoros de Kenton: los 11 que faltaban
+
+- Bobcat Dive Site: 6 (23:48 a 23:51)
+- Belpoint Strait: 5 (0:06 a 0:07)
+- Con esto tienes los 45 tesoros y los 8 naufragios.
+
+### Desde las 21:13
+
+- Tareas opcionales: 73 → 84
+- Atracos a tiendas (Hugo's Quick-Mart): 17 → 18
+- Droga vendida: 55.330 → 64.030 $
+- Billetes marcados vendidos: 23.600 → 41.240 $
+- Vehículos vendidos: 59.565 → 82.005 $
+- Estilos descubiertos: 3 → 5
+- Vehículos descubiertos: 90 → 99
+- Armas descubiertas: 31 → 38
+- Dinero ganado: 317.295 $ más
+- 6 garajes: 7th Ave, Vela Rota Drive, Wyatt Motors, Bonita Court, Store n' Bolt y Paradise Garage
+
+## Misiones hechas
+
+**Capítulo 1:** Prologue, Gone Fishing, Gear Up, Just a Scratch, Lab Fees, Unwanted Attention, Pipework, Hey Arnold!, Island Dreams, Feng Shui, Coming Home, Buck Me, Donnie's Drop, Down to Earth, Building a Life, Clear Skies, Day Release, Swamped, Don Gone, Recalibration, Tourist Trap, Home Sweet Home, Discharge Time.
+
+**Capítulo 2:** What's in the Bag?, Ambulance Chaser, Just Moved In, Play Nurse, Girls' Trip, Overnight Charges, Behind on Payments, Moses, Daily Driver, Slam Dunk, Breakfast Run, Coffee Break, Afternoon Delight, Checking Out, Thrillbillies (opcional), Twist Wrist, Smash, Grab (opcional).
+
+**Capítulo 3:** Welcome to Vice City, Dealer's Choice, Meet the Heders, Dubious Provenance, Mami Knows Best, Tyrone, Here, Kitty Kitty, Car Service, Top Billing, Boobie Time, First Impressions, Crosstown Traffic.
+
+Las horas salen de las fechas que guarda la propia partida. Donde no hay hora, el orden está deducido.
