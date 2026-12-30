@@ -1,0 +1,6 @@
+*.cmd text eol=crlf
+programa/LEEME.txt text eol=crlf
+*.webp binary
+*.woff2 binary
+*.zip binary
+*.jpg binary

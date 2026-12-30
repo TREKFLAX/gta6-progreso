@@ -1,0 +1,3 @@
+@font-face{font-family:Archivo;src:url(/fuentes/archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%}
+*{box-sizing:border-box;margin:0;padding:0}html,body{background:transparent;overflow:hidden}body{color:#fff;font:500 20px/1.25 Archivo;font-variant-numeric:tabular-nums}
+.exp{font-stretch:122%;font-weight:850;letter-spacing:-.02em;line-height:1}img{display:block}#p{transition:opacity .35s}.m{width:1em;height:1em;fill:currentColor;flex:none}

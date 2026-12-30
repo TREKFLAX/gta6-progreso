@@ -1,0 +1,25 @@
+TREKFLAX GTAHUB 2.1.0
+Tu sesión de rol en GTAHUB, en Discord, en un panel propio y en OBS.
+
+CÓMO SE USA
+1. Descomprime la carpeta donde quieras (no la abras dentro del zip) y abre Instalar.cmd. Se queda en marcha, arranca con Windows y abre el panel.
+2. En la sección Discord, pon tu Application ID. Ahí están los pasos.
+3. Entra en GTAHUB como siempre. Lo demás es solo.
+
+QUÉ HACE Y QUÉ NO
+- Funciona por fuera de FiveM. No mete nada en el juego ni abre su proceso.
+- Lee el registro que FiveM escribe en este PC (FiveM.app\logs) para saber cuándo entras y sales de GTAHUB.
+- Pide a gtahub.gg los datos públicos de su web: gente conectada y directos.
+- Mira en trekflax-gtahub.pages.dev si hay una versión nueva. No manda ningún dato tuyo.
+- No sabe tu dinero, tu trabajo, tu coche ni dónde estás dentro del servidor.
+- FiveM no dice si estás en Orion o en Andromeda: eliges el tuyo en el panel.
+- Tus sesiones y ajustes se guardan solo en la carpeta «datos».
+
+LOGO E IMÁGENES
+Son de GTAHUB. No van dentro de este programa: se bajan de gtahub.gg la primera vez.
+No es un programa oficial de GTAHUB ni de FiveM. Si lo vas a repartir, pide permiso antes a GTAHUB.
+
+Para quitarlo: Quitar.cmd y borra la carpeta.
+
+Hecho por TREKFLAX con ayuda de Claude.
+Letra Archivo (SIL OFL, web\fuentes\OFL.txt). Iconos Lucide (ISC) y Simple Icons (CC0). Python 3.12 (python\LICENSE.txt).
