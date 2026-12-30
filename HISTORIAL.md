@@ -1,6 +1,6 @@
 # Historial de GTA 6
 
-De la primera partida guardada en este PC a la última, la del 30 de diciembre de 2026 a las 2:43.
+De la primera partida guardada en este PC a la última, la del 30 de diciembre de 2026 a las 18:14.
 
 ## Resumen por fechas
 
@@ -12,6 +12,7 @@ De la primera partida guardada en este PC a la última, la del 30 de diciembre d
 | 29 dic, 21:13 | 39,04 % | 49,50 % | 48 | 73 | 17 | 462.376 $ |
 | 30 dic, 2:32 | 41,99 % | 52,47 % | 51 | 84 | 20 | 754.033 $ |
 | 30 dic, 2:43 | 42,28 % | 52,47 % | 51 | 84 | 21 | 779.671 $ |
+| 30 dic, 18:14 | 47,81 % | 60,39 % | 59 | 94 | 21 | 930.864 $ |
 
 De la partida del 29 a las 2:52 no queda copia, solo los datos apuntados ese día.
 
@@ -51,7 +52,7 @@ De la partida del 29 a las 2:52 no queda copia, solo los datos apuntados ese dí
 - 11 armas únicas más, 3 carreras ganadas y 6 oros en el campo de tiro.
 - Garajes: Mitchel Auto Center, Persistence Road y Port Gellhorn Station.
 
-## Hoy: de la tarde del 29 a las 2:43 del 30
+## De la tarde del 29 a las 2:43 del 30
 
 **Del 34,98 % al 42,28 %** en total y del 46,53 % al 52,47 % en la historia.
 
@@ -86,12 +87,48 @@ De la partida del 29 a las 2:52 no queda copia, solo los datos apuntados ese dí
 - Dinero ganado: 317.295 $ más
 - 6 garajes: 7th Ave, Vela Rota Drive, Wyatt Motors, Bonita Court, Store n' Bolt y Paradise Garage
 
+## 30 de diciembre, de 13:38 a 18:14
+
+**Del 42,28 % al 47,81 %** en total y del 52,47 % al 60,39 % en la historia.
+
+### Historia: 8 misiones
+
+- Caught Slipping, Credit Check y Sinfrontera National Bank (antes de las 16:11)
+- Security Expert (16:21)
+- Ride or Die y Company Property (17:03)
+- Cooties (17:36)
+- Safe Word (18:14)
+
+### Tus primeros bancos
+
+- Completados: Lombank de Bayside y Fleeca pequeño de Ocean Beach
+- A medias, falta la caja fuerte: Fleeca de Washington Beach y Fleeca grande de Ocean Beach
+- Botín: 59.708 $
+- 3 cajeros reventados: 26.820 $
+
+### Joyerías: 3
+
+- Blanc & Giroux, Covgari y Roval Jewelry, con sus cajas fuertes. Botín: 53.868 $
+
+### Lo demás
+
+- Arma única: Kalinga .50 de Gil
+- Garaje: Shore Court Garage
+- Coche: el Gauntlet Hellfire vuelve a estar en el garaje, y ya tienes el Stanier del 55
+- Tareas opcionales: 84 → 94
+- Billetes marcados vendidos: 41.240 → 101.180 $
+- Vehículos descubiertos: 99 → 106
+- Armas descubiertas: 38 → 41
+- Acrobacias: 1 → 4
+- Desafíos: 9 → 11
+- Dinero ganado: 151.193 $ más
+
 ## Misiones hechas
 
 **Capítulo 1:** Prologue, Gone Fishing, Gear Up, Just a Scratch, Lab Fees, Unwanted Attention, Pipework, Hey Arnold!, Island Dreams, Feng Shui, Coming Home, Buck Me, Donnie's Drop, Down to Earth, Building a Life, Clear Skies, Day Release, Swamped, Don Gone, Recalibration, Tourist Trap, Home Sweet Home, Discharge Time.
 
 **Capítulo 2:** What's in the Bag?, Ambulance Chaser, Just Moved In, Play Nurse, Girls' Trip, Overnight Charges, Behind on Payments, Moses, Daily Driver, Slam Dunk, Breakfast Run, Coffee Break, Afternoon Delight, Checking Out, Thrillbillies (opcional), Twist Wrist, Smash, Grab (opcional).
 
-**Capítulo 3:** Welcome to Vice City, Dealer's Choice, Meet the Heders, Dubious Provenance, Mami Knows Best, Tyrone, Here, Kitty Kitty, Car Service, Top Billing, Boobie Time, First Impressions, Crosstown Traffic.
+**Capítulo 3:** Welcome to Vice City, Dealer's Choice, Meet the Heders, Dubious Provenance, Mami Knows Best, Tyrone, Here, Kitty Kitty, Car Service, Top Billing, Boobie Time, First Impressions, Caught Slipping, Crosstown Traffic, Credit Check, Sinfrontera National Bank, Security Expert, Ride or Die, Company Property, Safe Word, Cooties.
 
-Las horas salen de las fechas que guarda la propia partida. Donde no hay hora, el orden está deducido.
+Las horas salen de las fechas que guarda la propia partida y de los autoguardados del día 30: son la hora en la que ya estaba hecho. Donde no hay hora, el orden está deducido.
