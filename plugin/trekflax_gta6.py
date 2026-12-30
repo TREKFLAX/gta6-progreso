@@ -17,7 +17,8 @@ import time
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
-VERSION = "1.1.0"
+VERSION = "1.1.1"
+ESPERA_JUGANDO = 600
 AQUI = Path(__file__).resolve().parent
 sys.path[:0] = [str(AQUI), str(AQUI / "motor" / "directo")]
 WIN = sys.platform == "win32"
@@ -190,9 +191,12 @@ class Programa:
     def mirar_partida(self):
         if self.leyendo:
             return
+        # Leer la partida cuesta varios segundos de procesador y disco: con el juego abierto, como mucho cada 10 minutos.
+        if time.monotonic() - self.leida_en < (ESPERA_JUGANDO if self.jugando else 45):
+            return
         import partida
         u = partida.ultima()
-        if not u or u == self.est_marca or time.time() - u[1] < 3 or time.monotonic() - self.leida_en < 45:
+        if not u or u == self.est_marca or time.time() - u[1] < 3:
             return
         self.leyendo, self.leida_en = True, time.monotonic()
         threading.Thread(target=self._leer_partida, args=(u,), daemon=True).start()

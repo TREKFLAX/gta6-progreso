@@ -2,7 +2,7 @@
 
 Tu partida de GTA VI y **todas tus estadísticas** en Discord, en un panel propio y en OBS. En español. [English below](#english).
 
-### [⬇ Descargar TREKFLAX GTA6 1.1.0](https://github.com/TREKFLAX/gta6-progreso/raw/main/descarga/TREKFLAX-GTA6.zip)
+### [⬇ Descargar TREKFLAX GTA6 1.1.1](https://github.com/TREKFLAX/gta6-progreso/raw/main/descarga/TREKFLAX-GTA6.zip)
 
 ![El panel, con el cielo de Leonida al atardecer, la matrícula con el progreso y la tarjeta de Discord](capturas/panel.png)
 
@@ -15,7 +15,7 @@ Conduciendo un Gauntlet Hellfire • ★★
 Avance de la sesión: +1,88 % • 3 misiones • +83.028 $
 ```
 
-**En tu panel.** Se abre en el navegador, solo en tu PC: objetivos, misiones por capítulo, armas, garaje, dinero, policía, robos, curiosidades y Jason contra Lucia. Se actualiza solo con cada guardado y autoguardado. El cielo sigue la hora y la lluvia de tu partida, y el coche corre a tu velocidad.
+**En tu panel.** Se abre en el navegador, solo en tu PC: objetivos, misiones por capítulo, armas, garaje, dinero, policía, robos, curiosidades y Jason contra Lucia. Se actualiza solo: cada 10 minutos mientras juegas y al cerrar el juego. El cielo sigue la hora y la lluvia de tu partida, y el coche corre a tu velocidad.
 
 ![Jason y Lucia cara a cara](capturas/estadisticas.png)
 
@@ -64,7 +64,7 @@ Para quitarlo, abre `Quitar.cmd` y borra la carpeta.
 | Qué ves | Qué hacer |
 |---|---|
 | «Juego abierto, sin datos» | Cierra y abre el juego. Si sigue, comprueba que ViceHook carga y que está `ViceLuau.asi` en `mods`. |
-| No salen estadísticas | Guarda en el juego y espera un minuto. Si sigue, abre `Instalar.cmd` con internet. |
+| No salen estadísticas | Guarda en el juego. Mientras juegas, la partida se lee como mucho cada 10 minutos, y otra vez al cerrar el juego, para no quitarle velocidad. Si sigue, abre `Instalar.cmd` con internet. |
 | No sale nada en Discord | Mira que Discord esté abierto y que tengas encendido compartir tu actividad. |
 | No ves tus botones | Es normal: Discord no te enseña los tuyos, los ven los demás. |
 
