@@ -8,3 +8,5 @@ Dos cosas en este repositorio:
 ![Panel de TREKFLAX GTA6](plugin/capturas/panel.png)
 
 Mi canal: [youtube.com/@TREKFLAX](https://www.youtube.com/@TREKFLAX)
+
+<!-- gtavimods-FUT7 -->
