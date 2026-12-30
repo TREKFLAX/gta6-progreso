@@ -1,0 +1,7 @@
+# Se crean en cada PC y no se publican
+datos/
+anterior/
+python/
+__pycache__/
+*.pyc
+claves.json

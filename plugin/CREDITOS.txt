@@ -1,0 +1,23 @@
+TREKFLAX GTA6 1.1.0
+Tu partida de GTA VI y todas tus estadísticas en Discord, en un panel propio y en OBS.
+
+Licencia: GPL-3.0 (LICENSE), con los términos adicionales de motor/partida/NOTICE. Sin garantía.
+No es un producto de Rockstar Games ni de Take-Two Interactive, ni está aprobado por ellos.
+
+Está hecho con partes de otros proyectos libres, modificadas en diciembre de 2026:
+
+- GTA VI Rich Presence 2.0.3, de michaelpopi1 (GPL-3.0): https://github.com/michaelpopi1/GTA-VI-Rich-Presence
+  Lugares, vehículos, zonas, radios, reconocimiento de actividades y conexión con Discord (motor/directo y juego/lib).
+  La tarjeta usa por ahora su aplicación de Discord y sus imágenes. Se puede cambiar con "application_id" en datos/ajustes.json.
+
+- Based on Save Garage by NotHGM (https://github.com/NotHGM/save-garage)
+  Los lectores de la partida guardada (motor/partida), con su NOTICE y su licencia. Esto es una versión modificada, no la
+  oficial: NotHGM no la ha hecho, revisado ni apoyado. Para apoyar al original: https://savegarage.dev/support
+
+- ViceHook, de 0x000NULL, ejecuta el script dentro del juego. No va incluido: https://github.com/0x000NULL/vicehook
+
+- La partida la cifra el juego. Las claves no van incluidas: el instalador las lee de gta6_save_tool.py, de alfizari
+  (https://github.com/alfizari/GTA-6-Save-decrypt), que baja de GitHub comprobando que es ese archivo exacto.
+
+- Letra Barlow, de Jeremy Tribby (SIL Open Font License, web/fuentes/OFL.txt).
+- La descarga incluye Python 3.12.10 oficial para Windows (Python Software Foundation, python/LICENSE.txt).

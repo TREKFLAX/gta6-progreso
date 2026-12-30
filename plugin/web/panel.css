@@ -1,0 +1,139 @@
+/* TREKFLAX GTA6. Leonida al volante: matrícula, carretera, tique de peaje y un cielo que sigue la hora de tu partida. */
+@font-face{font-family:Barlow;font-weight:400;font-display:swap;src:url(/fuentes/barlow-400.woff2)format("woff2")}
+@font-face{font-family:Barlow;font-weight:500;font-display:swap;src:url(/fuentes/barlow-500.woff2)format("woff2")}
+@font-face{font-family:Barlow;font-weight:600;font-display:swap;src:url(/fuentes/barlow-600.woff2)format("woff2")}
+@font-face{font-family:"Barlow Condensed";font-weight:500;font-display:swap;src:url(/fuentes/barlow-condensed-500.woff2)format("woff2")}
+@font-face{font-family:"Barlow Condensed";font-weight:600;font-display:swap;src:url(/fuentes/barlow-condensed-600.woff2)format("woff2")}
+@font-face{font-family:"Barlow Condensed";font-weight:700;font-display:swap;src:url(/fuentes/barlow-condensed-700.woff2)format("woff2")}
+:root{
+  --fondo:#102834;--sup:#15323f;--sup2:#1d4150;--raya:#2d5566;--arena:#f6ecd6;--tinta:#12303d;--gris:#a8c0ca;
+  --sol:#e0a23a;--jason:#29a3b5;--lucia:#ee6f57;
+  --num:"Barlow Condensed","Bahnschrift","Arial Narrow",sans-serif;--txt:Barlow,"Segoe UI",system-ui,sans-serif;
+  --ancho:1240px;--margen:clamp(16px,4vw,40px);color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--fondo);color:var(--arena);font:400 16px/1.5 var(--txt);-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,ul{margin:0;padding:0}
+h2{font:700 clamp(34px,4.4vw,48px)/1 var(--num);letter-spacing:-.005em}
+h3{font:600 21px/1.2 var(--num)}
+a{color:inherit;text-underline-offset:3px}
+.suave{color:var(--gris)}
+.dentro{max-width:calc(var(--ancho) + 2*var(--margen));margin:0 auto;padding:0 var(--margen)}
+:focus-visible{outline:3px solid var(--sol);outline-offset:3px;border-radius:4px}
+
+/* barra de arriba */
+.nav{position:sticky;top:0;z-index:5;background:var(--fondo);border-bottom:1px solid var(--raya)}
+.nav .dentro{display:flex;align-items:center;gap:28px;height:58px}
+.marca{font:700 25px/1 var(--num);text-decoration:none;white-space:nowrap}
+.nav nav{display:flex;gap:4px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+.nav nav a{font:600 17px/1 var(--num);text-decoration:none;color:var(--gris);padding:9px 11px;border-radius:5px;white-space:nowrap}
+.nav nav a:hover{color:var(--arena);background:var(--sup2)}
+.nav nav a.aqui{color:var(--tinta);background:var(--arena)}
+
+/* la escena: cielo según la hora de Leonida, y la carretera a tu velocidad */
+.escena{position:relative;overflow:hidden;isolation:isolate;--c1:#2c3a63;--c2:#b4586c;--c3:#f5a25a;--mar:#5a5078;--lejos:#7d4c69;--cerca:#2a2b49;--luz:#ffd27a;--estrellas:0;--astro:#ffe0a3;background:var(--c1)}
+.escena[data-hora=noche]{--c1:#0a1a30;--c2:#15304b;--c3:#2a4d69;--mar:#143a52;--lejos:#1a3951;--cerca:#0c2132;--luz:#f4c65f;--estrellas:1;--astro:#e9eef2}
+.escena[data-hora=amanecer]{--c1:#43708f;--c2:#cf9089;--c3:#f8cf93;--mar:#6d8a9c;--lejos:#8f7f8f;--cerca:#33465d;--luz:#ffe2a1;--astro:#fff0c9}
+.escena[data-hora=dia]{--c1:#2585b1;--c2:#79c3d6;--c3:#dcefe2;--mar:#2a8ea1;--lejos:#7fb4be;--cerca:#2c6272;--luz:#d9eef0;--astro:#fff6d8}
+.escena.lluvia .cielo{filter:saturate(.45) brightness(.78)}
+.cielo{position:absolute;inset:0 0 92px;z-index:-2}.cielo svg{width:100%;height:100%;display:block}
+.agua{position:absolute;inset:0 0 92px;z-index:-1;display:none;background:repeating-linear-gradient(102deg,transparent 0 13px,#dcecf533 13px 14px,transparent 14px 31px);background-size:220px 220px;animation:cae .55s linear infinite}
+.lluvia .agua{display:block}.lluvia #astro{opacity:.3}@keyframes cae{to{background-position:-47px 220px}}
+.frente{display:grid;grid-template-columns:minmax(300px,390px) minmax(0,430px);justify-content:space-between;gap:32px 48px;align-items:start;padding-top:44px;padding-bottom:58px}
+.placa{background:var(--arena);color:var(--tinta);border-radius:18px;padding:16px 22px 18px;text-align:center;box-shadow:inset 0 0 0 5px var(--arena),inset 0 0 0 9px var(--tinta),0 14px 30px #0b1c3059;position:relative}
+.placa:before,.placa:after{content:"";position:absolute;top:21px;width:13px;height:13px;border-radius:50%;background:var(--tinta)}.placa:before{left:28px}.placa:after{right:28px}
+.placa .estado{font:700 25px/1 var(--num);color:#c2513b}
+.placa .cifra{font:700 clamp(80px,9vw,112px)/.92 var(--num);letter-spacing:-.02em;margin:7px 0 5px;font-variant-numeric:tabular-nums}
+.placa .cifra small{font-size:.48em;margin-left:.08em;letter-spacing:0}
+.placa .pie{font:600 18px/1.2 var(--num)}
+.conex{margin-top:14px;display:inline-flex;flex-wrap:wrap;gap:4px 16px;background:var(--fondo);border-radius:8px;padding:8px 14px;font-size:14.5px}
+.conex span:before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:8px;background:var(--gris)}.conex .si:before{background:#5fc08a}.conex .no:before{background:none;box-shadow:inset 0 0 0 2px var(--gris)}
+
+/* así te ven en Discord */
+.disc{background:#2b2d31;color:#dbdee1;border-radius:12px;padding:16px 18px;font-size:15px;line-height:1.35;box-shadow:0 14px 30px #0b1c3059}
+.disc .cab{font-weight:600;font-size:13.5px;margin-bottom:11px;color:#b5bac1}.disc .fila{display:flex;gap:15px}
+.disc .img{width:92px;height:92px;border-radius:9px;flex:none;position:relative;background:linear-gradient(#b4586c,#f5a25a 56%,#2a8ea1 57%,#1d6f80);display:grid;place-items:center;font:700 40px/1 var(--num);color:#fff}
+.disc .mini{position:absolute;right:-7px;bottom:-7px;width:35px;height:35px;border-radius:50%;border:4px solid #2b2d31;background:var(--jason);display:grid;place-items:center;font:700 17px/1 var(--num)}.disc .mini.l{background:var(--lucia)}
+.disc b{display:block;color:#f2f3f5;font-weight:600}.disc .t{min-width:0;overflow-wrap:anywhere}.disc .frase{min-height:1.35em}.disc .tiempo{color:#7bc79a;font-variant-numeric:tabular-nums}
+.disc .bot{margin-top:14px;display:grid;gap:8px}.disc .bot span{background:#4e5058;border-radius:5px;text-align:center;padding:7px;font-weight:500;color:#fff}
+.entra{animation:entra .38s cubic-bezier(.2,.8,.3,1)}@keyframes entra{from{opacity:0;transform:translateY(7px)}}
+.mandos{margin-top:12px;background:var(--fondo);border-radius:12px;padding:14px 18px;display:grid;grid-template-columns:1fr auto;gap:12px 18px;align-items:end}
+.mandos>.todo{grid-column:1/-1}
+
+/* carretera */
+.via{position:relative;height:92px;background:#22323c;border-top:5px solid #c9c2b0;overflow:hidden}
+.via:before{content:"";position:absolute;left:0;right:0;bottom:15px;height:6px;background:linear-gradient(90deg,var(--sol) 50%,transparent 50%) 0 0/128px 100%;animation:corre var(--dura,1s) linear infinite paused}
+.anda .via:before,.anda .rueda{animation-play-state:running}
+@keyframes corre{to{background-position:-128px 0}}
+.via .dentro{position:relative;height:100%;display:flex;align-items:center;gap:26px}
+.coche{width:168px;flex:none;margin-top:-26px;display:block}
+.rueda{transform-box:fill-box;transform-origin:center;animation:gira var(--gira,.5s) linear infinite paused}@keyframes gira{to{transform:rotate(-360deg)}}
+.dice{font:600 clamp(19px,2.3vw,27px)/1.15 var(--num);margin-top:-18px;min-width:0;overflow:hidden;text-overflow:ellipsis;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+
+/* tique de la sesión */
+.tique{position:relative;margin-top:-1px;background:var(--arena);color:var(--tinta);-webkit-mask:radial-gradient(circle 7px at 50% 100%,#0000 98%,#000) 0 0/22px 100% repeat-x;mask:radial-gradient(circle 7px at 50% 100%,#0000 98%,#000) 0 0/22px 100% repeat-x}
+.tique .dentro{padding-top:24px;padding-bottom:36px}
+.tique h2{font-size:30px;margin-bottom:16px}
+.tique .suave{color:#4c6570}
+.cifras{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:20px 26px}
+.cifras b{display:block;font:700 33px/1 var(--num);font-variant-numeric:tabular-nums}.cifras span{display:block;font-size:14.5px;line-height:1.3;color:var(--gris);margin-top:5px}
+.tique .cifras span{color:#4c6570}
+
+/* secciones */
+section.s{padding:64px 0 0}.s>h2{margin-bottom:26px}
+.dos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:38px 52px}.tres{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:38px 44px}
+.ancha{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:38px 52px}
+.dos h3,.tres h3,.ancha h3{padding-bottom:10px;margin-bottom:8px;border-bottom:2px solid var(--raya)}
+.sep{height:36px}
+.nota{font-size:14.5px;margin-top:12px}
+
+.barra{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 14px;padding:8px 0;font-size:15.5px;line-height:1.3}
+.barra .v{font:600 17.5px/1.2 var(--num);font-variant-numeric:tabular-nums;white-space:nowrap}
+.barra .r{grid-column:1/-1;height:9px;border-radius:5px;background:var(--sup2);overflow:hidden}.barra .r i{display:block;height:100%;background:var(--sol);border-radius:0 5px 5px 0;min-width:3px}
+.barra.hecha .v{color:var(--arena)}.barra.hecha .v:before{content:"✓ "}.barra.cero{color:var(--gris)}
+.linea{border-bottom:1px solid var(--sup2)}.linea:last-child{border:0}
+
+.caps{display:grid;gap:14px}.cap{display:grid;grid-template-columns:auto 1fr auto;gap:14px;align-items:center;font:600 19px/1 var(--num)}
+.cap .tramos{display:flex;gap:2px;height:20px}.cap .tramos i{flex:1;background:var(--sup2);border-radius:2px}.cap .tramos i.x{background:var(--sol)}.cap em{font-style:normal;color:var(--gris);font-variant-numeric:tabular-nums}
+
+/* Jason y Lucia, cara a cara */
+.duelo{display:grid;gap:6px}
+.duelo .cab,.duelo .d{display:grid;grid-template-columns:minmax(0,1fr) 190px minmax(0,1fr);gap:18px;align-items:center}
+.duelo .cab b{font:700 34px/1 var(--num);display:flex;align-items:center;gap:12px}.duelo .cab b:before{content:"";width:16px;height:16px;border-radius:4px;background:var(--jason)}.duelo .cab b:first-child{justify-content:flex-end}.duelo .cab b:last-child:before{background:var(--lucia)}
+.duelo .d{padding:5px 0}.duelo .d>span{text-align:center;font-size:15px;line-height:1.2;color:var(--gris)}
+.duelo .l{display:flex;align-items:center;gap:11px;font:600 20px/1 var(--num);font-variant-numeric:tabular-nums}.duelo .l:first-child{justify-content:flex-end}
+.duelo .l i{height:22px;border-radius:0 5px 5px 0;background:var(--lucia);min-width:2px;order:-1}.duelo .l:first-child i{order:2;background:var(--jason);border-radius:5px 0 0 5px}
+
+/* garaje: los favoritos, con su matrícula */
+.podio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-bottom:38px}
+.mat{background:var(--arena);color:var(--tinta);border-radius:12px;padding:15px 18px 14px;box-shadow:inset 0 0 0 3px var(--arena),inset 0 0 0 5px var(--tinta)}
+.mat b{font:700 clamp(23px,2.5vw,31px)/1.05 var(--num);display:block;overflow-wrap:anywhere}.mat p{font-size:15px;margin-top:5px;color:#3d5661}
+
+.tabla{overflow:auto;max-height:470px;background:var(--sup);border-radius:10px;scrollbar-color:var(--raya) transparent}
+table{border-collapse:collapse;width:100%;font-size:15.5px}
+th{position:sticky;top:0;background:var(--sup2);font:600 16.5px/1.2 var(--num);z-index:1}th button{all:unset;cursor:pointer;display:block;width:100%;padding:11px 14px;box-sizing:border-box}th button:hover{color:#fff}th button:focus-visible{outline:3px solid var(--sol);outline-offset:-3px}
+th[aria-sort=descending] button:after{content:" ↓"}th[aria-sort=ascending] button:after{content:" ↑"}
+td{padding:8px 14px;border-top:1px solid var(--sup2)}th,td{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}th:first-child,td:first-child{text-align:left}
+tbody tr:hover{background:#1a3b4a}
+
+#graf{position:relative;touch-action:pan-y}#graf svg{display:block;width:100%;height:270px}
+#graf span{position:absolute;font:500 14px/1 var(--num);color:var(--gris)}
+#graf .punto{position:absolute;width:12px;height:12px;border-radius:50%;background:var(--sol);box-shadow:0 0 0 3px var(--fondo);transform:translate(-50%,-50%)}
+#globo{position:absolute;pointer-events:none;background:var(--arena);color:var(--tinta);border-radius:8px;padding:9px 13px;font-size:14.5px;line-height:1.35;display:none;white-space:nowrap;z-index:2}#globo b{font:700 22px/1.1 var(--num);display:block}
+
+/* ajustes */
+.op{display:flex;gap:12px;align-items:center;padding:9px 0;cursor:pointer}.op+.op{border-top:1px solid var(--sup2)}
+.op input{appearance:none;width:42px;height:24px;border-radius:12px;background:var(--raya);margin:0;flex:none;position:relative;cursor:pointer;transition:background .15s}.op input:after{content:"";position:absolute;left:3px;top:3px;width:18px;height:18px;border-radius:50%;background:var(--arena);transition:transform .15s}.op input:checked{background:var(--jason)}.op input:checked:after{transform:translateX(18px)}
+label.arriba{display:block;font-size:14.5px;color:var(--gris);margin-bottom:5px}
+select,input[type=text],input[type=url]{width:100%;background:var(--sup2);color:var(--arena);border:1px solid var(--raya);border-radius:7px;padding:10px 12px;font:inherit;font-size:15.5px}
+input[type=range]{width:100%;accent-color:var(--sol);margin:9px 0}
+.boton{background:var(--arena);color:var(--tinta);border:0;border-radius:7px;padding:10px 18px 11px;font:600 18px/1.2 var(--num);cursor:pointer}.boton:hover{background:#fff}.boton:active{transform:translateY(1px)}
+form{display:grid;grid-template-columns:1fr 1fr;gap:14px 18px;margin-top:6px}form .boton{grid-column:1/-1;justify-self:start}
+.vacio{background:var(--sup);border-radius:10px;padding:28px;max-width:62ch}
+footer{margin-top:76px;border-top:1px solid var(--raya);padding:26px 0 54px;font-size:14.5px;color:var(--gris)}footer p{max-width:92ch;margin-top:9px}footer a{color:var(--arena)}
+
+@media(max-width:980px){.tres,.ancha{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.ancha{grid-template-columns:minmax(0,1fr)}.frente{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:26px}.nav .dentro{gap:16px}}
+@media(max-width:760px){html{scroll-padding-top:104px}.nav .dentro{flex-wrap:wrap;height:auto;padding-top:12px;gap:8px}.nav nav{margin:0 calc(-1*var(--margen));padding:0 var(--margen) 9px;width:calc(100% + 2*var(--margen))}
+ .frente,.dos,.tres,.podio{grid-template-columns:minmax(0,1fr)}.frente{padding-top:24px;padding-bottom:44px}.podio{gap:12px}.coche{width:122px;margin-top:-34px}.via .dentro{gap:16px}section.s{padding-top:50px}
+ .duelo .cab,.duelo .d{grid-template-columns:minmax(0,1fr) 104px minmax(0,1fr);gap:9px}.duelo .l{font-size:18px;gap:7px}.duelo .cab b{font-size:27px}form{grid-template-columns:1fr}.cifras{grid-template-columns:repeat(auto-fill,minmax(112px,1fr))}#graf svg{height:210px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,:before,:after{animation:none!important;transition:none!important}}

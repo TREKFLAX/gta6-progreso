@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><title>TREKFLAX GTA6, barra para OBS</title><link rel="icon" href="/icono.ico">
+<style>@font-face{font-family:BC;font-weight:600;src:url(/fuentes/barlow-condensed-600.woff2)}@font-face{font-family:BC;font-weight:700;src:url(/fuentes/barlow-condensed-700.woff2)}
+*{box-sizing:border-box}html,body{margin:0;background:transparent;overflow:hidden}
+#b{position:relative;display:flex;align-items:center;height:84px;margin:8px;padding:0 30px 0 0;width:max-content;max-width:calc(100vw - 16px);background:#102834;color:#f6ecd6;border-radius:14px;font-family:BC,Bahnschrift,"Arial Narrow",sans-serif;overflow:hidden}
+#p{align-self:stretch;display:flex;align-items:center;background:#f6ecd6;color:#12303d;box-shadow:inset 0 0 0 4px #f6ecd6,inset 0 0 0 7px #12303d;border-radius:14px;padding:0 24px;font-size:46px;font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums}
+#v{overflow:hidden;height:46px;margin-left:24px}#t{font-size:35px;line-height:46px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;transition:transform .32s cubic-bezier(.5,0,.8,.4),opacity .32s}
+#t.sale{transform:translateY(-100%);opacity:0}#t.llega{transform:translateY(100%);opacity:0;transition:none}
+#l{position:absolute;left:0;bottom:0;height:4px;width:100%;background:#e0a23a;transform-origin:left;transform:scaleX(0)}.oculto{visibility:hidden}</style></head>
+<body><div id="b" class="oculto"><div id="p"></div><div id="v"><div id="t"></div></div><div id="l"></div></div>
+<script>const g=i=>document.getElementById(i);let u='';
+async function lee(){try{const d=await(await fetch('/api/estado')).json(),x=d.tarjeta?.[1]||'';g('b').className=d.est&&x?'':'oculto';if(d.est)g('p').textContent=d.est.total.toLocaleString('es-ES',{maximumFractionDigits:2})+' %';
+if(x!==u){u=x;const t=g('t'),l=g('l');t.className='sale';setTimeout(()=>{t.textContent=x;t.className='llega';t.offsetWidth;t.className=''},330);l.getAnimations().forEach(a=>a.cancel());l.animate([{transform:'scaleX(1)'},{transform:'scaleX(0)'}],{duration:d.ajustes.segundos*1000,fill:'forwards'})}}catch{g('b').className='oculto'}}
+lee();setInterval(lee,2000)</script></body></html>
