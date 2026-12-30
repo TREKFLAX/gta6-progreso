@@ -1,25 +1,23 @@
 # Progreso de GTA 6
 
-Partida: «Palabra de seguridad», guardada el 30 de diciembre de 2026 a las 18:14.
+Partida: «El eslabón perdido», guardada el 30 de diciembre de 2026 a las 22:47.
 
-**Total: 47,81 %** (antes 42,28 %)
+**Total: 49,64 %** (antes 47,81 %)
 
 ## Novedades
 
-- Historia: 52,5 % → 60,4 %
-- Tareas opcionales: 84 → 94 de 100
-- Bancos completados: 0 → 2 de 22
-- Joyerías y casas de empeño: 11 → 14 de 34
-- Billetes marcados vendidos ($): 41240 → 101180 de 250000
-- Acrobacias: 1 → 4 de 300
-- Desafíos: 9 → 11 de 70
-- Vehículos descubiertos: 99 → 106 de 200
-- Armas descubiertas: 38 → 41 de 50
-- Misiones de historia: Caught Slipping, Credit Check, Sinfrontera National Bank, Security Expert, Ride or Die, Company Property, Cooties y Safe Word
-- Bancos: Lombank de Bayside y Fleeca pequeño de Ocean Beach. A medias, sin la caja fuerte: Fleeca de Washington Beach y Fleeca grande de Ocean Beach
-- Joyerías: Blanc & Giroux, Covgari y Roval Jewelry
-- Arma única: Kalinga .50 de Gil
-- Garaje: Shore Court Garage
+- Historia: 60,4 % → 62,4 %
+- Tareas opcionales: 94 → 97 de 100
+- Operaciones de bandas: 21 → 23 de 39
+- Droga vendida ($): 64030 → 82210 de 100000
+- Vehículos vendidos ($): 82005 → 87760 de 200000
+- Estilos descubiertos: 5 → 6 de 70
+- Vehículos descubiertos: 106 → 110 de 200
+- Armas descubiertas: 41 → 44 de 50
+- Escondites de bandas nuevos: Weed Grow, Palmer Fishing Warehouse
+- Misiones de historia: South Leonida Real Estate y The Missing Link
+- Armas únicas: La Polilla Negra KZ-59 y Marabunta Grande Type 9
+- Reloj: Crowex Octane 'Elite', en Palmer Fishing Warehouse
 
 El recorrido completo está en [HISTORIAL.md](HISTORIAL.md).
 
@@ -27,18 +25,18 @@ El recorrido completo está en [HISTORIAL.md](HISTORIAL.md).
 
 | Objetivo | Llevas | Total | % |
 |---|---|---|---|
-| Historia | 60,4 % | — | 60,4 % |
-| Tareas opcionales | 94 | 100 | 93,1 % |
-| Operaciones de bandas | 21 | 39 | 53,8 % |
+| Historia | 62,4 % | — | 62,4 % |
+| Tareas opcionales | 97 | 100 | 96,0 % |
+| Operaciones de bandas | 23 | 39 | 59,0 % |
 | Bancos completados | 2 | 22 | 9,1 % |
 | Casas de préstamos | 0 | 7 | 0,0 % |
 | Joyerías y casas de empeño | 14 | 34 | 41,2 % |
 | Atracos a tiendas | 18 | 50 | 36,0 % |
-| Droga vendida ($) | 64030 | 100000 | 64,0 % |
+| Droga vendida ($) | 82210 | 100000 | 82,2 % |
 | ✅ Joyas vendidas ($) | 100000 | 100000 | 100,0 % |
 | Billetes marcados vendidos ($) | 101180 | 250000 | 40,5 % |
 | Cámaras acorazadas | 0 | 8 | 0,0 % |
-| Vehículos vendidos ($) | 82005 | 200000 | 41,0 % |
+| Vehículos vendidos ($) | 87760 | 200000 | 43,9 % |
 | ✅ Colecciones de Kenton | 5 | 5 | 100,0 % |
 | Colecciones de cromos | 0 | 15 | 0,0 % |
 | Lugares WAiNK | 0 | 100 | 0,0 % |
@@ -46,7 +44,7 @@ El recorrido completo está en [HISTORIAL.md](HISTORIAL.md).
 | Revistas, libros y cómics | 4 | 30 | 13,3 % |
 | Lugares de meditación | 1 | 15 | 6,7 % |
 | Flamencos de cocaína o listas de reproducción | 0 | — | 0,0 % |
-| Estilos descubiertos | 5 | 70 | 7,1 % |
+| Estilos descubiertos | 6 | 70 | 8,6 % |
 | Carreras ganadas | 3 | 30 | 10,0 % |
 | Oros en desafíos de carreras | 0 | 10 | 0,0 % |
 | Oros en el campo de tiro | 6 | 42 | 14,3 % |
@@ -58,16 +56,14 @@ El recorrido completo está en [HISTORIAL.md](HISTORIAL.md).
 | Acrobacias | 4 | 300 | 1,3 % |
 | Desafíos | 11 | 70 | 15,7 % |
 | Barajas de Bret | 0 | 15 | 0,0 % |
-| Vehículos descubiertos | 106 | 200 | 53,0 % |
-| Armas descubiertas | 41 | 50 | 82,0 % |
+| Vehículos descubiertos | 110 | 200 | 55,0 % |
+| Armas descubiertas | 44 | 50 | 88,0 % |
 | Animales | 6 | 100 | 6,0 % |
 
 ## Bandas que faltan
 
 - Manatee Motel
 - M7 Compound
-- Weed Grow
-- Palmer Fishing Warehouse
 - Watson Bay Safehouse
 - Farm Fix Meth Lab
 - Sound4Sound Studio
@@ -84,7 +80,7 @@ El recorrido completo está en [HISTORIAL.md](HISTORIAL.md).
 - Walker Farm
 - Carter Mining Boathouse
 
-El juego pide 18 más. Hay 19 en la lista porque Illegal Goods Store, extra de la edición Ultimate, también le ha sumado al contador.
+El juego pide 16 más. Hay 17 en la lista porque Illegal Goods Store, extra de la edición Ultimate, también le ha sumado al contador.
 
 ## Coches y armas especiales que faltan
 

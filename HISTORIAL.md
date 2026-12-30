@@ -1,6 +1,6 @@
 # Historial de GTA 6
 
-De la primera partida guardada en este PC a la última, la del 30 de diciembre de 2026 a las 18:14.
+De la primera partida guardada en este PC a la última, la del 30 de diciembre de 2026 a las 22:47.
 
 ## Resumen por fechas
 
@@ -13,6 +13,7 @@ De la primera partida guardada en este PC a la última, la del 30 de diciembre d
 | 30 dic, 2:32 | 41,99 % | 52,47 % | 51 | 84 | 20 | 754.033 $ |
 | 30 dic, 2:43 | 42,28 % | 52,47 % | 51 | 84 | 21 | 779.671 $ |
 | 30 dic, 18:14 | 47,81 % | 60,39 % | 59 | 94 | 21 | 930.864 $ |
+| 30 dic, 22:47 | 49,64 % | 62,37 % | 61 | 97 | 23 | 974.783 $ |
 
 De la partida del 29 a las 2:52 no queda copia, solo los datos apuntados ese día.
 
@@ -123,12 +124,36 @@ De la partida del 29 a las 2:52 no queda copia, solo los datos apuntados ese dí
 - Desafíos: 9 → 11
 - Dinero ganado: 151.193 $ más
 
+## 30 de diciembre, de 18:27 a 22:47
+
+**Del 47,81 % al 49,64 %** en total y del 60,39 % al 62,37 % en la historia.
+
+### Historia: 2 misiones
+
+- South Leonida Real Estate (20:55)
+- The Missing Link (22:10)
+
+### Bandas: 2
+
+- Palmer Fishing Warehouse (22:30), con La Polilla Negra KZ-59, un reloj Crowex y la caja fuerte
+- Weed Grow (antes de las 22:47), con la Marabunta Grande Type 9, el Verdant Buccaneer y las 2 cajas fuertes
+
+### Lo demás
+
+- Tareas opcionales: 94 → 97
+- Droga vendida: 64.030 → 82.210 $
+- Vehículos vendidos: 82.005 → 87.760 $
+- Estilos descubiertos: 5 → 6
+- Vehículos descubiertos: 106 → 110
+- Armas descubiertas: 41 → 44
+- Dinero ganado: 43.919 $ más
+
 ## Misiones hechas
 
 **Capítulo 1:** Prologue, Gone Fishing, Gear Up, Just a Scratch, Lab Fees, Unwanted Attention, Pipework, Hey Arnold!, Island Dreams, Feng Shui, Coming Home, Buck Me, Donnie's Drop, Down to Earth, Building a Life, Clear Skies, Day Release, Swamped, Don Gone, Recalibration, Tourist Trap, Home Sweet Home, Discharge Time.
 
 **Capítulo 2:** What's in the Bag?, Ambulance Chaser, Just Moved In, Play Nurse, Girls' Trip, Overnight Charges, Behind on Payments, Moses, Daily Driver, Slam Dunk, Breakfast Run, Coffee Break, Afternoon Delight, Checking Out, Thrillbillies (opcional), Twist Wrist, Smash, Grab (opcional).
 
-**Capítulo 3:** Welcome to Vice City, Dealer's Choice, Meet the Heders, Dubious Provenance, Mami Knows Best, Tyrone, Here, Kitty Kitty, Car Service, Top Billing, Boobie Time, First Impressions, Caught Slipping, Crosstown Traffic, Credit Check, Sinfrontera National Bank, Security Expert, Ride or Die, Company Property, Safe Word, Cooties.
+**Capítulo 3:** Welcome to Vice City, Dealer's Choice, Meet the Heders, Dubious Provenance, Mami Knows Best, South Leonida Real Estate, Tyrone, Here, Kitty Kitty, Car Service, Top Billing, Boobie Time, First Impressions, Caught Slipping, Crosstown Traffic, Credit Check, Sinfrontera National Bank, Security Expert, Ride or Die, Company Property, The Missing Link, Safe Word, Cooties.
 
 Las horas salen de las fechas que guarda la propia partida y de los autoguardados del día 30: son la hora en la que ya estaba hecho. Donde no hay hora, el orden está deducido.
