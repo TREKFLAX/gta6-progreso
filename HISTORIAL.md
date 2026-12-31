@@ -1,6 +1,6 @@
 # Historial de GTA 6
 
-De la primera partida guardada en este PC a la última, la del 31 de diciembre de 2026 a la 1:59.
+De la primera partida guardada en este PC a la última, la del 31 de diciembre de 2026 a las 2:18.
 
 ## Resumen por fechas
 
@@ -15,6 +15,7 @@ De la primera partida guardada en este PC a la última, la del 31 de diciembre d
 | 30 dic, 18:14 | 47,81 % | 60,39 % | 59 | 94 | 21 | 930.864 $ |
 | 30 dic, 22:47 | 49,64 % | 62,37 % | 61 | 97 | 23 | 974.783 $ |
 | 31 dic, 1:59 | 54,10 % | 69,30 % | 68 | 100 | 24 | 1.229.732 $ |
+| 31 dic, 2:18 | 54,12 % | 69,30 % | 68 | 100 | 24 | 1.235.282 $ |
 
 De la partida del 29 a las 2:52 no queda copia, solo los datos apuntados ese día.
 
@@ -183,6 +184,16 @@ De la partida del 29 a las 2:52 no queda copia, solo los datos apuntados ese dí
 - Vehículos descubiertos: 110 → 119
 - Armas descubiertas: 44 → 47
 - Dinero ganado: 254.949 $ más
+
+## 31 de diciembre, de la 1:59 a las 2:18
+
+**Del 54,10 % al 54,12 %** en total.
+
+- Vendido el Stallion del 68
+- Mejorados el Comet S2, el Dominator Buggy y el Stanier del 55: 69.570 $ en el taller
+- 2 saltos más, uno con su reto: caer dentro del aparcamiento de LPL
+- 1 desafío de compras completado
+- Dinero ganado: 5.550 $ más
 
 ## Misiones hechas
 
