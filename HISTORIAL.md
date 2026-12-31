@@ -1,6 +1,6 @@
 # Historial de GTA 6
 
-De la primera partida guardada en este PC a la última, la del 30 de diciembre de 2026 a las 22:47.
+De la primera partida guardada en este PC a la última, la del 31 de diciembre de 2026 a la 1:59.
 
 ## Resumen por fechas
 
@@ -14,6 +14,7 @@ De la primera partida guardada en este PC a la última, la del 30 de diciembre d
 | 30 dic, 2:43 | 42,28 % | 52,47 % | 51 | 84 | 21 | 779.671 $ |
 | 30 dic, 18:14 | 47,81 % | 60,39 % | 59 | 94 | 21 | 930.864 $ |
 | 30 dic, 22:47 | 49,64 % | 62,37 % | 61 | 97 | 23 | 974.783 $ |
+| 31 dic, 1:59 | 54,10 % | 69,30 % | 68 | 100 | 24 | 1.229.732 $ |
 
 De la partida del 29 a las 2:52 no queda copia, solo los datos apuntados ese día.
 
@@ -148,12 +149,49 @@ De la partida del 29 a las 2:52 no queda copia, solo los datos apuntados ese dí
 - Armas descubiertas: 41 → 44
 - Dinero ganado: 43.919 $ más
 
+## Del 30 de diciembre a las 22:47 al 31 a la 1:59
+
+**Del 49,64 % al 54,10 %** en total y del 62,37 % al 69,30 % en la historia.
+
+### Historia: 7 misiones y capítulo 3 terminado
+
+- Bricked Up (23:01)
+- Hidden Charges (23:28)
+- The Cartel Heist (1:05), última del capítulo 3
+- Ocean Beach (1:15) y Another Life (1:25), ya en el capítulo 4
+- La segunda parte de Dubious Provenance
+- Company Cars (1:59): Comet S2 para Lucia y Carbonizzare para Jason
+
+### Tareas opcionales: las 100
+
+- Objetivo completado
+
+### Bandas y atracos
+
+- Farm Fix Meth Lab (0:19), con la Throttler Verro, la Searing Zombie Bobber y la caja fuerte
+- Banco ShoreFront de Ambrosia, completado
+- Legendary Custom Jewelry, completada
+- Botín de los dos: 36.450 $
+
+### Lo demás
+
+- Garaje: Thompson Court Garage
+- Tareas opcionales: 97 → 100
+- Droga vendida: 82.210 → 93.730 $
+- Billetes marcados vendidos: 101.180 → 110.350 $
+- Vehículos vendidos: 87.760 → 96.350 $
+- Vehículos descubiertos: 110 → 119
+- Armas descubiertas: 44 → 47
+- Dinero ganado: 254.949 $ más
+
 ## Misiones hechas
 
 **Capítulo 1:** Prologue, Gone Fishing, Gear Up, Just a Scratch, Lab Fees, Unwanted Attention, Pipework, Hey Arnold!, Island Dreams, Feng Shui, Coming Home, Buck Me, Donnie's Drop, Down to Earth, Building a Life, Clear Skies, Day Release, Swamped, Don Gone, Recalibration, Tourist Trap, Home Sweet Home, Discharge Time.
 
 **Capítulo 2:** What's in the Bag?, Ambulance Chaser, Just Moved In, Play Nurse, Girls' Trip, Overnight Charges, Behind on Payments, Moses, Daily Driver, Slam Dunk, Breakfast Run, Coffee Break, Afternoon Delight, Checking Out, Thrillbillies (opcional), Twist Wrist, Smash, Grab (opcional).
 
-**Capítulo 3:** Welcome to Vice City, Dealer's Choice, Meet the Heders, Dubious Provenance, Mami Knows Best, South Leonida Real Estate, Tyrone, Here, Kitty Kitty, Car Service, Top Billing, Boobie Time, First Impressions, Caught Slipping, Crosstown Traffic, Credit Check, Sinfrontera National Bank, Security Expert, Ride or Die, Company Property, The Missing Link, Safe Word, Cooties.
+**Capítulo 3:** Welcome to Vice City, Dealer's Choice, Meet the Heders, Dubious Provenance, Mami Knows Best, South Leonida Real Estate, Tyrone, Here, Kitty Kitty, Car Service, Top Billing, Boobie Time, First Impressions, Caught Slipping, Crosstown Traffic, Credit Check, Sinfrontera National Bank, Security Expert, Ride or Die, Company Property, The Missing Link, Safe Word, Cooties, Bricked Up, Hidden Charges, The Cartel Heist.
 
-Las horas salen de las fechas que guarda la propia partida y de los autoguardados del día 30: son la hora en la que ya estaba hecho. Donde no hay hora, el orden está deducido.
+**Capítulo 4:** Ocean Beach, Another Life, Dubious Provenance, Company Cars.
+
+Las horas salen de las fechas que guarda la propia partida y de los autoguardados desde el día 30: son la hora en la que ya estaba hecho. Donde no hay hora, el orden está deducido.

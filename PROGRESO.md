@@ -1,23 +1,29 @@
 # Progreso de GTA 6
 
-Partida: «El eslabón perdido», guardada el 30 de diciembre de 2026 a las 22:47.
+Partida: «Coches de empresa», guardada el 31 de diciembre de 2026 a la 1:59.
 
-**Total: 49,64 %** (antes 47,81 %)
+**Total: 54,10 %** (antes 49,64 %)
 
 ## Novedades
 
-- Historia: 60,4 % → 62,4 %
-- Tareas opcionales: 94 → 97 de 100
-- Operaciones de bandas: 21 → 23 de 39
-- Droga vendida ($): 64030 → 82210 de 100000
-- Vehículos vendidos ($): 82005 → 87760 de 200000
-- Estilos descubiertos: 5 → 6 de 70
-- Vehículos descubiertos: 106 → 110 de 200
-- Armas descubiertas: 41 → 44 de 50
-- Escondites de bandas nuevos: Weed Grow, Palmer Fishing Warehouse
-- Misiones de historia: South Leonida Real Estate y The Missing Link
-- Armas únicas: La Polilla Negra KZ-59 y Marabunta Grande Type 9
-- Reloj: Crowex Octane 'Elite', en Palmer Fishing Warehouse
+- Historia: 62,4 % → 69,3 %
+- Tareas opcionales: 97 → 100 de 100
+- Operaciones de bandas: 23 → 24 de 39
+- Bancos completados: 2 → 3 de 22
+- Joyerías y casas de empeño: 14 → 15 de 34
+- Droga vendida ($): 82210 → 93730 de 100000
+- Billetes marcados vendidos ($): 101180 → 110350 de 250000
+- Vehículos vendidos ($): 87760 → 96350 de 200000
+- Revistas, libros y cómics: 4 → 5 de 30
+- Vehículos descubiertos: 110 → 119 de 200
+- Armas descubiertas: 44 → 47 de 50
+- Escondites de bandas nuevos: Farm Fix Meth Lab
+- Misiones de historia: Bricked Up, Hidden Charges, The Cartel Heist, Ocean Beach, Another Life, Dubious Provenance (segunda parte) y Company Cars. Capítulo 3 terminado
+- Banco: ShoreFront de Ambrosia
+- Joyería: Legendary Custom Jewelry
+- Arma única: Throttler Verro
+- Coches: Comet S2 (Lucia) y Carbonizzare (Jason)
+- Garaje: Thompson Court Garage
 
 El recorrido completo está en [HISTORIAL.md](HISTORIAL.md).
 
@@ -25,23 +31,23 @@ El recorrido completo está en [HISTORIAL.md](HISTORIAL.md).
 
 | Objetivo | Llevas | Total | % |
 |---|---|---|---|
-| Historia | 62,4 % | — | 62,4 % |
-| Tareas opcionales | 97 | 100 | 96,0 % |
-| Operaciones de bandas | 23 | 39 | 59,0 % |
-| Bancos completados | 2 | 22 | 9,1 % |
+| Historia | 69,3 % | — | 69,3 % |
+| ✅ Tareas opcionales | 100 | 100 | 100,0 % |
+| Operaciones de bandas | 24 | 39 | 61,5 % |
+| Bancos completados | 3 | 22 | 13,6 % |
 | Casas de préstamos | 0 | 7 | 0,0 % |
-| Joyerías y casas de empeño | 14 | 34 | 41,2 % |
+| Joyerías y casas de empeño | 15 | 34 | 44,1 % |
 | Atracos a tiendas | 18 | 50 | 36,0 % |
-| Droga vendida ($) | 82210 | 100000 | 82,2 % |
+| Droga vendida ($) | 93730 | 100000 | 93,7 % |
 | ✅ Joyas vendidas ($) | 100000 | 100000 | 100,0 % |
-| Billetes marcados vendidos ($) | 101180 | 250000 | 40,5 % |
+| Billetes marcados vendidos ($) | 110350 | 250000 | 44,1 % |
 | Cámaras acorazadas | 0 | 8 | 0,0 % |
-| Vehículos vendidos ($) | 87760 | 200000 | 43,9 % |
+| Vehículos vendidos ($) | 96350 | 200000 | 48,2 % |
 | ✅ Colecciones de Kenton | 5 | 5 | 100,0 % |
 | Colecciones de cromos | 0 | 15 | 0,0 % |
 | Lugares WAiNK | 0 | 100 | 0,0 % |
 | Descubrimientos submarinos | 6 | 33 | 18,2 % |
-| Revistas, libros y cómics | 4 | 30 | 13,3 % |
+| Revistas, libros y cómics | 5 | 30 | 16,7 % |
 | Lugares de meditación | 1 | 15 | 6,7 % |
 | Flamencos de cocaína o listas de reproducción | 0 | — | 0,0 % |
 | Estilos descubiertos | 6 | 70 | 8,6 % |
@@ -56,8 +62,8 @@ El recorrido completo está en [HISTORIAL.md](HISTORIAL.md).
 | Acrobacias | 4 | 300 | 1,3 % |
 | Desafíos | 11 | 70 | 15,7 % |
 | Barajas de Bret | 0 | 15 | 0,0 % |
-| Vehículos descubiertos | 110 | 200 | 55,0 % |
-| Armas descubiertas | 44 | 50 | 88,0 % |
+| Vehículos descubiertos | 119 | 200 | 59,5 % |
+| Armas descubiertas | 47 | 50 | 94,0 % |
 | Animales | 6 | 100 | 6,0 % |
 
 ## Bandas que faltan
@@ -65,7 +71,6 @@ El recorrido completo está en [HISTORIAL.md](HISTORIAL.md).
 - Manatee Motel
 - M7 Compound
 - Watson Bay Safehouse
-- Farm Fix Meth Lab
 - Sound4Sound Studio
 - La Perle Trap House
 - Illegal Sneaker Trade
@@ -80,7 +85,7 @@ El recorrido completo está en [HISTORIAL.md](HISTORIAL.md).
 - Walker Farm
 - Carter Mining Boathouse
 
-El juego pide 16 más. Hay 17 en la lista porque Illegal Goods Store, extra de la edición Ultimate, también le ha sumado al contador.
+El juego pide 15 más. Hay 16 en la lista porque Illegal Goods Store, extra de la edición Ultimate, también le ha sumado al contador.
 
 ## Coches y armas especiales que faltan
 
